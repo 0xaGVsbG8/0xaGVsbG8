@@ -26,7 +26,7 @@
 ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
 
 
-## My Proxmox Setup <img src="https://cdn-icons-png.flaticon.com/128/1383/1383395.png" width="25" />
+## <img src="https://cdn-icons-png.flaticon.com/128/1383/1383395.png" width="25" /> My Proxmox Setup 
 My personal virtualization environment running Proxmox VE.
 
 - **Hypervisor:** Proxmox VE 9.3
